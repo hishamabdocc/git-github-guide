@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="./img/fruit.png">
+<link rel="apple-touch-icon" href="./img/logo-180.png">
+<meta name="theme-color" content="#f7711c">
+<title>أول repo على GitHub | الشغل مع GitHub</title>
+<meta name="description" content="إنشاء مستودع على GitHub، والفرق بين repo فاضي وrepo فيه README.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="دليل Git و GitHub">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="أول repo على GitHub | الشغل مع GitHub">
+<meta property="og:description" content="إنشاء مستودع على GitHub، والفرق بين repo فاضي وrepo فيه README.">
+<meta property="og:url" content="https://git-github-guide.pages.dev/lesson-3-1.html">
+<meta property="og:image" content="https://git-github-guide.pages.dev/og-image.jpg">
+<meta property="og:image:secure_url" content="https://git-github-guide.pages.dev/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="دليل Git و GitHub بالعربي: من الصفر للاحتراف">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أول repo على GitHub | الشغل مع GitHub">
+<meta name="twitter:description" content="إنشاء مستودع على GitHub، والفرق بين repo فاضي وrepo فيه README.">
+<meta name="twitter:image" content="https://git-github-guide.pages.dev/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="menu-wrap">
+    <button class="mbtn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" hidden>
+      <a class="mi home" href="index.html">الرئيسية</a>
+      <a class="mi" href="unit-1.html" data-unit="1"><span class="mn">1</span><span class="mt">الأساسيات</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-2.html" data-unit="2"><span class="mn">2</span><span class="mt">دورة العمل المحلية</span><span class="md">&#10003;</span></a>
+      <a class="mi cur" href="unit-3.html" data-unit="3"><span class="mn">3</span><span class="mt">الشغل مع <bdi>GitHub</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-4.html" data-unit="4"><span class="mn">4</span><span class="mt">إدارة الـ <bdi>Remotes</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-5.html" data-unit="5"><span class="mn">5</span><span class="mt">الفروع والدمج</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-6.html" data-unit="6"><span class="mn">6</span><span class="mt"><bdi>Pull Requests</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-7.html" data-unit="7"><span class="mn">7</span><span class="mt">تحترف</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="cheat-sheet.html"><span class="mn">&#8801;</span><span class="mt">Cheat Sheet</span></a>
+      <a class="mi" href="sources.html"><span class="mn">&#167;</span><span class="mt">المصادر</span></a>
+    </nav>
+  </div>
+  <a class="brand" href="index.html">
+    <img class="logo" src="./img/fruit.png" alt="مشمش">
+    <span class="bname"><b>Git &amp; GitHub</b><small>مشمش هاب</small></span>
+  </a>
+  <a class="pill" href="index.html" title="الدروس اللي خلصتها"><bdi id="pillCount">0/44</bdi><img src="./img/fruit.png" alt=""></a>
+</header>
+<main class="wrap">
+<aside class="rail">
+  <div class="rail-t"><a href="unit-3.html">الوحدة 3 · الشغل مع GitHub</a></div>
+  <nav class="rail-nav">
+    <a class="rli cur" href="lesson-3-1.html" data-lesson="3-1"><bdi>3.1</bdi><span>أول <bdi>repo</bdi> على <bdi>GitHub</bdi></span></a>
+    <a class="rli" href="lesson-3-2.html" data-lesson="3-2"><bdi>3.2</bdi><span>اربط مشروعك المحلي بـ <bdi>GitHub</bdi></span></a>
+    <a class="rli" href="lesson-3-3.html" data-lesson="3-3"><bdi>3.3</bdi><span>المصادقة: <bdi>SSH</bdi> و <bdi>PAT</bdi></span></a>
+    <a class="rli" href="lesson-3-4.html" data-lesson="3-4"><bdi>3.4</bdi><span><span class="lb" dir="ltr"><bdi>git clone</bdi>:</span> تشتغل على مشروع موجود</span></a>
+    <a class="rli" href="lesson-3-5.html" data-lesson="3-5"><bdi>3.5</bdi><span>الدورة اليومية مع <bdi>GitHub</bdi></span></a>
+    <a class="rli" href="lesson-3-6.html" data-lesson="3-6"><bdi>3.6</bdi><span><bdi>Lab</bdi> 3 · <bdi>GitHub</bdi> من الأول للآخر</span></a>
+  </nav>
+</aside>
+<div class="main">
+  <div class="lhead">
+    <div class="lcrumb"><a href="index.html">الرئيسية</a> <span>/</span> <a href="unit-3.html">الوحدة 3</a></div>
+    <h1><bdi>3.1</bdi> أول <bdi>repo</bdi> على <bdi>GitHub</bdi></h1>
+    <div class="lmeta">
+      <span>درس <bdi>1</bdi> من <bdi>6</bdi></span>
+      <span class="dot"></span>
+      <span>حوالي <bdi>4</bdi> دقيقة قراية</span>
+    </div>
+  </div>
+  <article class="body">
+<p>المشروع المحلي شغال، بس لسه على جهازك بس. الخطوة الجاية إنه يبقى له نسخة على <code class="ic" dir="ltr">GitHub</code>، وده بيبدأ بإنشاء <bdi>repo</bdi> هناك.</p>
+<h3 class="h3">إنشاء الحساب</h3>
+<p>لو معندكش حساب، ادخل <code class="ic" dir="ltr">github.com</code> واعمل حساب. استخدم نفس الإيميل اللي ظبطته في <code class="ic" dir="ltr">git config</code>، عشان الـ <bdi>commits</bdi> اللي هترفعها تتنسب لحسابك وتظهر بصورتك.</p>
+<h3 class="h3">إنشاء الـ <bdi>repo</bdi></h3>
+<ol class="ol"><li>من الصفحة الرئيسية، اضغط الزر <code class="ic" dir="ltr">+</code> فوق على اليمين واختار <span class="lb" dir="ltr"><code class="ic" dir="ltr">New repository</code>.</span></li><li>اكتب اسم الـ <bdi>repo</bdi>، مثلًا <span class="lb" dir="ltr"><code class="ic" dir="ltr">git-lab</code>.</span> الاسم ده هو اللي هيظهر في رابط المشروع.</li><li>اختار <code class="ic" dir="ltr">Public</code> أ<span class="nb">و <code class="ic" dir="ltr">Private</code></span>. العام أي حد يقدر يشوفه، والخاص إنت واللي تديهم صلاحية بس.</li><li><b>مهم</b>: لو مشروعك موجود على جهازك بالفعل، مفيش داعي تختار <code class="ic" dir="ltr">Add a README file</code> ولا <code class="ic" dir="ltr">.gitignore</code> ولا <span class="lb" dir="ltr"><code class="ic" dir="ltr">license</code>.</span> اختار <code class="ic" dir="ltr">Create repository</code> على طول، وسيب الصفحة اللي بعدها مفتوحة.</li><li>لو المشروع جديد خالص ومفيش حاجة على جهازك، ينفع تختار <code class="ic" dir="ltr">Add a README file</code> وتشتغل <span class="nb">بالـ <code class="ic" dir="ltr">clone</code></span> (الدرس 3.4).</li></ol>
+<h3 class="h3">ليه الـ <bdi>README</bdi> مهم</h3>
+<p>الصفحة الأولى لأي <bdi>repo</bdi> على <code class="ic" dir="ltr">GitHub</code> بتعرض ملف <code class="ic" dir="ltr">README.md</code> لو موجود. الملف ده هو واجهة المشروع: اسمه، بيعمل إيه، وإزاي يتشغّل. اكتبه من الأول، حتى لو سطرين، لأنه أول حاجة أي حد (وممكن إنت بعد شهر) هيقراها.</p>
+<figure class="code"><div class="code-h"><span class="code-l">text</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b"><span class="cm"># git-lab</span>
+
+مشروع تدريبي على Git و GitHub.</pre></figure>
+<p><code class="ic" dir="ltr">Markdown</code> بيسمح بعناوين وقوايم وكود، والملف بيظهر منسق تلقائيًا على <span class="lb" dir="ltr"><code class="ic" dir="ltr">GitHub</code>.</span></p>
+<h3 class="h3">إيه اللي بيحصل بعد الإنشاء</h3>
+<p><code class="ic" dir="ltr">GitHub</code> بيعرض صفحة فيها أوامر جاهزة للربط، وده اللي هنستخدمه في الدرس الجاي. أهم حاجة تلاحظها:</p>
+<ul class="ul"><li>الـ <bdi>repo</bdi> الجديد <b>فاضي</b> ومفيهوش ولا <span class="lb" dir="ltr"><code class="ic" dir="ltr">commit</code>.</span></li><li>فيه صفحة اسمها <code class="ic" dir="ltr">Settings</code> فيها صلاحيات الوصول، وفيها كمان قسم <code class="ic" dir="ltr">Pages</code> اللي هنستخدمه لو عايز تنشر موقع.</li><li>رابط الـ <bdi>repo</bdi> بيبقى بالشكل <code class="ic" dir="ltr">https://github.com/USERNAME/REPO.git</code>، والرابط ده هو اللي بتستخدمه في <span class="lb" dir="ltr"><code class="ic" dir="ltr">Git</code>.</span></li></ul>
+<h3 class="h3"><bdi>public</bdi> ولا <bdi>private</bdi></h3>
+<div class="tw"><table class="tb"><thead><tr><th>الحالة</th><th>امتى تستخدمها</th></tr></thead><tbody><tr><td class="cmd"><bdi>Public</bdi><button class="copy mini" type="button" data-copy data-text="Public" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td><td data-l="امتى تستخدمها">مشاريع تتعلم منها، بورتفوليو، مساهمة في <bdi>open source</bdi></td></tr><tr><td class="cmd"><bdi>Private</bdi><button class="copy mini" type="button" data-copy data-text="Private" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td><td data-l="امتى تستخدمها">شغل شركة، مشروع شخصي لسه مش جاهز، أي حاجة فيها بيانات</td></tr></tbody></table></div>
+<p>تقدر تغيّر الحالة في أي وقت من <code class="ic" dir="ltr">Settings</code>، بس اعرف إن أي حد كان شاف الـ <bdi>repo</bdi> العام ممكن يكون عمل نسخة منه (<span class="lb" dir="ltr"><bdi>fork</bdi>)</span> قبل ما تغيّره.</p>
+<aside class="cal cal-warn">لو رفعت ملف فيه كلمة سر أو مفتاح <bdi>API</bdi> بالغلط، مسح الملف في <code class="ic" dir="ltr">commit</code> جديد مش كفاية. المفتاح بيفضل في تاريخ الـ <span class="lb" dir="ltr"><bdi>repo</bdi>.</span> الحل: غيّر المفتاح نفسه فورًا، وبعدها نضّف التاريخ لو محتاج.</aside>
+<h3 class="h3">ربط الأسماء</h3>
+<p><code class="ic" dir="ltr">GitHub</code> بيعرض جانب كل <code class="ic" dir="ltr">commit</code> اسم وإيميل صاحب الـ <span class="lb" dir="ltr"><bdi>commit</bdi>.</span> لو الإيميل اللي في <code class="ic" dir="ltr">git config</code> مش مضاف لحسابك، الـ <bdi>commit</bdi> هيتحسب لصاحب الإيميل ده أو يظهر من غير حساب. تأكد إن الإيميل مضاف في <span class="lb" dir="ltr"><code class="ic" dir="ltr">Settings → Emails</code>.</span></p>
+  </article>
+  <div class="lend">
+    <button class="fin" id="finishBtn" type="button" data-lesson="3-1">خلصت الدرس ده</button>
+    <div class="lend-t" id="lendT">علم عليه وهتلاقي نفسك في الشريط اللي فوق.</div>
+  </div>
+  <nav class="lnav">
+    <a class="navbtn" href="unit-2.html"><small>آخر درس في الوحدة اللي فاتت</small><b>الشغل مع GitHub</b></a>
+    <a class="navbtn nx" href="lesson-3-2.html"><small>الدرس الجاي</small><b>اربط مشروعك المحلي بـ <bdi>GitHub</bdi></b></a>
+  </nav>
+</div>
+</main><footer class="ftr">
+  <div class="social">
+    <a class="soc" href="https://www.facebook.com/share/19tprR5JzH/" aria-label="Facebook" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.3 0-1.3-.1-2.45-.1-2.4 0-4.05 1.45-4.05 4.15v2.25H7.5V14h2.7v8h3.3z"/></svg>
+    </a>
+    <a class="soc" href="https://www.instagram.com/mshmsh_tech" aria-label="Instagram" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5 0-4.7.07-.94.04-1.4.2-1.72.32-.42.16-.72.36-1.03.67-.31.31-.5.61-.67 1.03-.13.33-.28.78-.32 1.72C3.5 8.5 3.5 8.85 3.5 12s0 3.5.07 4.7c.04.94.2 1.4.32 1.72.16.42.36.72.67 1.03.31.31.61.5 1.03.67.33.13.78.28 1.72.32 1.2.06 1.55.07 4.7.07s3.5 0 4.7-.07c.94-.04 1.4-.2 1.72-.32.42-.16.72-.36 1.03-.67.31-.31.5-.61.67-1.03.13-.33.28-.78.32-1.72.06-1.2.07-1.55.07-4.7s0-3.5-.07-4.7c-.04-.94-.2-1.4-.32-1.72a2.8 2.8 0 0 0-.67-1.03 2.8 2.8 0 0 0-1.03-.67c-.33-.13-.78-.28-1.72-.32C15.5 4 15.15 4 12 4zm0 3.05a4.95 4.95 0 1 1 0 9.9 4.95 4.95 0 0 1 0-9.9zm0 1.8a3.15 3.15 0 1 0 0 6.3 3.15 3.15 0 0 0 0-6.3zm6.3-1.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg>
+    </a>
+    <a class="soc" href="https://www.linkedin.com/company/mshmsh-tech/" aria-label="LinkedIn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0zM3.3 8.4h3.3V21H3.3V8.4zm5.6 0h3.16v1.72h.05c.44-.83 1.52-1.7 3.13-1.7 3.35 0 3.97 2.2 3.97 5.07V21h-3.3v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.38 1.6-2.38 3.27V21H8.9V8.4z"/></svg>
+    </a>
+  </div>
+  <div>دليل Git و GitHub بالعربي · <span class="made">MshMsh Tech</span></div>
+</footer>
+<script>window.GUIDE={"total":44,"units":[{"n":1,"ids":["1-1","1-2","1-3","1-4","1-5","1-6"]},{"n":2,"ids":["2-1","2-2","2-3","2-4","2-5","2-6","2-7","2-8"]},{"n":3,"ids":["3-1","3-2","3-3","3-4","3-5","3-6"]},{"n":4,"ids":["4-1","4-2","4-3","4-4","4-5","4-6"]},{"n":5,"ids":["5-1","5-2","5-3","5-4","5-5","5-6"]},{"n":6,"ids":["6-1","6-2","6-3","6-4","6-5","6-6","6-7","6-8"]},{"n":7,"ids":["7-1","7-2","7-3","7-4"]}]};</script>
+<script src="./js/main.js"></script>
+</body>
+</html>

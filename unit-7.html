@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="./img/fruit.png">
+<link rel="apple-touch-icon" href="./img/logo-180.png">
+<meta name="theme-color" content="#f7711c">
+<title>7 · تحترف | دليل Git و GitHub</title>
+<meta name="description" content="اختصارات، شبكة أمان، عادات، وأخطاء بتتكرر وحلولها.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="دليل Git و GitHub">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="7 · تحترف | دليل Git و GitHub">
+<meta property="og:description" content="اختصارات، شبكة أمان، عادات، وأخطاء بتتكرر وحلولها.">
+<meta property="og:url" content="https://git-github-guide.pages.dev/unit-7.html">
+<meta property="og:image" content="https://git-github-guide.pages.dev/og-image.jpg">
+<meta property="og:image:secure_url" content="https://git-github-guide.pages.dev/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="دليل Git و GitHub بالعربي: من الصفر للاحتراف">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="7 · تحترف | دليل Git و GitHub">
+<meta name="twitter:description" content="اختصارات، شبكة أمان، عادات، وأخطاء بتتكرر وحلولها.">
+<meta name="twitter:image" content="https://git-github-guide.pages.dev/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="menu-wrap">
+    <button class="mbtn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" hidden>
+      <a class="mi home" href="index.html">الرئيسية</a>
+      <a class="mi" href="unit-1.html" data-unit="1"><span class="mn">1</span><span class="mt">الأساسيات</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-2.html" data-unit="2"><span class="mn">2</span><span class="mt">دورة العمل المحلية</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-3.html" data-unit="3"><span class="mn">3</span><span class="mt">الشغل مع <bdi>GitHub</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-4.html" data-unit="4"><span class="mn">4</span><span class="mt">إدارة الـ <bdi>Remotes</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-5.html" data-unit="5"><span class="mn">5</span><span class="mt">الفروع والدمج</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-6.html" data-unit="6"><span class="mn">6</span><span class="mt"><bdi>Pull Requests</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi cur" href="unit-7.html" data-unit="7"><span class="mn">7</span><span class="mt">تحترف</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="cheat-sheet.html"><span class="mn">&#8801;</span><span class="mt">Cheat Sheet</span></a>
+      <a class="mi" href="sources.html"><span class="mn">&#167;</span><span class="mt">المصادر</span></a>
+    </nav>
+  </div>
+  <a class="brand" href="index.html">
+    <img class="logo" src="./img/fruit.png" alt="مشمش">
+    <span class="bname"><b>Git &amp; GitHub</b><small>مشمش هاب</small></span>
+  </a>
+  <a class="pill" href="index.html" title="الدروس اللي خلصتها"><bdi id="pillCount">0/44</bdi><img src="./img/fruit.png" alt=""></a>
+</header>
+<main class="wrap">
+<aside class="rail">
+  <div class="rail-t">الوحدات</div>
+  <nav class="rail-nav">
+      <a class="mi" href="unit-1.html" data-unit="1"><span class="mn">1</span><span class="mt">الأساسيات</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-2.html" data-unit="2"><span class="mn">2</span><span class="mt">دورة العمل المحلية</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-3.html" data-unit="3"><span class="mn">3</span><span class="mt">الشغل مع <bdi>GitHub</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-4.html" data-unit="4"><span class="mn">4</span><span class="mt">إدارة الـ <bdi>Remotes</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-5.html" data-unit="5"><span class="mn">5</span><span class="mt">الفروع والدمج</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-6.html" data-unit="6"><span class="mn">6</span><span class="mt"><bdi>Pull Requests</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi cur" href="unit-7.html" data-unit="7"><span class="mn">7</span><span class="mt">تحترف</span><span class="md">&#10003;</span></a>
+  </nav>
+</aside>
+<div class="main">
+  <div class="uhead">
+    <a class="crumb" href="index.html">الرئيسية</a>
+    <h1>الوحدة 7 · تحترف</h1>
+    <div class="usub"><bdi>Pro Tips</bdi></div>
+    <p class="udesc">اختصارات، شبكة أمان، عادات، وأخطاء بتتكرر وحلولها.</p>
+    <div class="umeta"><bdi>4 دروس</bdi> · حوالي <bdi>13</bdi> دقيقة</div>
+  </div>
+  <div class="abar small" id="unitBar" data-unit="7"><div class="fill"></div><img class="fruit" src="./img/fruit.png" alt=""></div>
+  <div class="uprog" id="unitProg">0 من 4 خلصوا</div>
+  <div class="llist">
+<a class="lrow" href="lesson-7-1.html" data-lesson="7-1">
+  <span class="lcheck"></span>
+  <span class="lnum"><bdi>7.1</bdi></span>
+  <span class="lbody"><span class="lt"><bdi>aliases</bdi> و <bdi>reflog</bdi></span><span class="ls">اختصارات توفر وقتك كل يوم، وسجل خفي بينقذك من أكبر غلطة.</span></span>
+  <span class="lmin"><bdi>3</bdi> د</span>
+</a>
+<a class="lrow" href="lesson-7-2.html" data-lesson="7-2">
+  <span class="lcheck"></span>
+  <span class="lnum"><bdi>7.2</bdi></span>
+  <span class="lbody"><span class="lt">عادات المحترفين</span><span class="ls">العادات اللي بتفرق بين مستخدم Git مبتدئ ومحترف، من غير أي أمر جديد.</span></span>
+  <span class="lmin"><bdi>3</bdi> د</span>
+</a>
+<a class="lrow" href="lesson-7-3.html" data-lesson="7-3">
+  <span class="lcheck"></span>
+  <span class="lnum"><bdi>7.3</bdi></span>
+  <span class="lbody"><span class="lt">أخطاء شائعة وحلولها</span><span class="ls">الأخطاء اللي بتتكرر مع كل مبتدئ، وحل كل واحد في خطوة.</span></span>
+  <span class="lmin"><bdi>3</bdi> د</span>
+</a>
+<a class="lrow" href="lesson-7-4.html" data-lesson="7-4">
+  <span class="lcheck"></span>
+  <span class="lnum"><bdi>7.4</bdi></span>
+  <span class="lbody"><span class="lt">خطة 30 يوم</span><span class="ls">جدول عملي تثبّت بيه اللي اتعلمته، وتخلّص أول مشروع حقيقي على GitHub.</span></span>
+  <span class="lmin"><bdi>4</bdi> د</span>
+</a>
+  </div>
+  <div class="uact">
+    <a class="btn" href="lesson-7-1.html">ابدأ الوحدة</a>
+    <a class="btn ghost" href="unit-6.html">الوحدة اللي فاتت</a>
+  </div>
+</div>
+</main><footer class="ftr">
+  <div class="social">
+    <a class="soc" href="https://www.facebook.com/share/19tprR5JzH/" aria-label="Facebook" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.3 0-1.3-.1-2.45-.1-2.4 0-4.05 1.45-4.05 4.15v2.25H7.5V14h2.7v8h3.3z"/></svg>
+    </a>
+    <a class="soc" href="https://www.instagram.com/mshmsh_tech" aria-label="Instagram" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5 0-4.7.07-.94.04-1.4.2-1.72.32-.42.16-.72.36-1.03.67-.31.31-.5.61-.67 1.03-.13.33-.28.78-.32 1.72C3.5 8.5 3.5 8.85 3.5 12s0 3.5.07 4.7c.04.94.2 1.4.32 1.72.16.42.36.72.67 1.03.31.31.61.5 1.03.67.33.13.78.28 1.72.32 1.2.06 1.55.07 4.7.07s3.5 0 4.7-.07c.94-.04 1.4-.2 1.72-.32.42-.16.72-.36 1.03-.67.31-.31.5-.61.67-1.03.13-.33.28-.78.32-1.72.06-1.2.07-1.55.07-4.7s0-3.5-.07-4.7c-.04-.94-.2-1.4-.32-1.72a2.8 2.8 0 0 0-.67-1.03 2.8 2.8 0 0 0-1.03-.67c-.33-.13-.78-.28-1.72-.32C15.5 4 15.15 4 12 4zm0 3.05a4.95 4.95 0 1 1 0 9.9 4.95 4.95 0 0 1 0-9.9zm0 1.8a3.15 3.15 0 1 0 0 6.3 3.15 3.15 0 0 0 0-6.3zm6.3-1.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg>
+    </a>
+    <a class="soc" href="https://www.linkedin.com/company/mshmsh-tech/" aria-label="LinkedIn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0zM3.3 8.4h3.3V21H3.3V8.4zm5.6 0h3.16v1.72h.05c.44-.83 1.52-1.7 3.13-1.7 3.35 0 3.97 2.2 3.97 5.07V21h-3.3v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.38 1.6-2.38 3.27V21H8.9V8.4z"/></svg>
+    </a>
+  </div>
+  <div>دليل Git و GitHub بالعربي · <span class="made">MshMsh Tech</span></div>
+</footer>
+<script>window.GUIDE={"total":44,"units":[{"n":1,"ids":["1-1","1-2","1-3","1-4","1-5","1-6"]},{"n":2,"ids":["2-1","2-2","2-3","2-4","2-5","2-6","2-7","2-8"]},{"n":3,"ids":["3-1","3-2","3-3","3-4","3-5","3-6"]},{"n":4,"ids":["4-1","4-2","4-3","4-4","4-5","4-6"]},{"n":5,"ids":["5-1","5-2","5-3","5-4","5-5","5-6"]},{"n":6,"ids":["6-1","6-2","6-3","6-4","6-5","6-6","6-7","6-8"]},{"n":7,"ids":["7-1","7-2","7-3","7-4"]}]};</script>
+<script src="./js/main.js"></script>
+</body>
+</html>

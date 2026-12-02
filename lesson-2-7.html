@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="./img/fruit.png">
+<link rel="apple-touch-icon" href="./img/logo-180.png">
+<meta name="theme-color" content="#f7711c">
+<title>التراجع: undo بكل أنواعه | دورة العمل المحلية</title>
+<meta name="description" content="خريطة كاملة للرجوع: من تعديل مش متسجل لحد commit قديم على السيرفر.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="دليل Git و GitHub">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="التراجع: undo بكل أنواعه | دورة العمل المحلية">
+<meta property="og:description" content="خريطة كاملة للرجوع: من تعديل مش متسجل لحد commit قديم على السيرفر.">
+<meta property="og:url" content="https://git-github-guide.pages.dev/lesson-2-7.html">
+<meta property="og:image" content="https://git-github-guide.pages.dev/og-image.jpg">
+<meta property="og:image:secure_url" content="https://git-github-guide.pages.dev/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="دليل Git و GitHub بالعربي: من الصفر للاحتراف">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="التراجع: undo بكل أنواعه | دورة العمل المحلية">
+<meta name="twitter:description" content="خريطة كاملة للرجوع: من تعديل مش متسجل لحد commit قديم على السيرفر.">
+<meta name="twitter:image" content="https://git-github-guide.pages.dev/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="menu-wrap">
+    <button class="mbtn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" hidden>
+      <a class="mi home" href="index.html">الرئيسية</a>
+      <a class="mi" href="unit-1.html" data-unit="1"><span class="mn">1</span><span class="mt">الأساسيات</span><span class="md">&#10003;</span></a>
+      <a class="mi cur" href="unit-2.html" data-unit="2"><span class="mn">2</span><span class="mt">دورة العمل المحلية</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-3.html" data-unit="3"><span class="mn">3</span><span class="mt">الشغل مع <bdi>GitHub</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-4.html" data-unit="4"><span class="mn">4</span><span class="mt">إدارة الـ <bdi>Remotes</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-5.html" data-unit="5"><span class="mn">5</span><span class="mt">الفروع والدمج</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-6.html" data-unit="6"><span class="mn">6</span><span class="mt"><bdi>Pull Requests</bdi></span><span class="md">&#10003;</span></a>
+      <a class="mi" href="unit-7.html" data-unit="7"><span class="mn">7</span><span class="mt">تحترف</span><span class="md">&#10003;</span></a>
+      <a class="mi" href="cheat-sheet.html"><span class="mn">&#8801;</span><span class="mt">Cheat Sheet</span></a>
+      <a class="mi" href="sources.html"><span class="mn">&#167;</span><span class="mt">المصادر</span></a>
+    </nav>
+  </div>
+  <a class="brand" href="index.html">
+    <img class="logo" src="./img/fruit.png" alt="مشمش">
+    <span class="bname"><b>Git &amp; GitHub</b><small>مشمش هاب</small></span>
+  </a>
+  <a class="pill" href="index.html" title="الدروس اللي خلصتها"><bdi id="pillCount">0/44</bdi><img src="./img/fruit.png" alt=""></a>
+</header>
+<main class="wrap">
+<aside class="rail">
+  <div class="rail-t"><a href="unit-2.html">الوحدة 2 · دورة العمل المحلية</a></div>
+  <nav class="rail-nav">
+    <a class="rli" href="lesson-2-1.html" data-lesson="2-1"><bdi>2.1</bdi><span><span class="lb" dir="ltr"><bdi>git init</bdi>:</span> أول <bdi>repo</bdi> على جهازك</span></a>
+    <a class="rli" href="lesson-2-2.html" data-lesson="2-2"><bdi>2.2</bdi><span><span class="lb" dir="ltr"><bdi>git status</bdi>:</span> الصورة اللي بتشوف بيها</span></a>
+    <a class="rli" href="lesson-2-3.html" data-lesson="2-3"><bdi>2.3</bdi><span><bdi>git add</bdi> و <bdi>rm</bdi> و <span class="lb" dir="ltr"><bdi>mv</bdi>:</span> تجهيز اللي هيتسجل</span></a>
+    <a class="rli" href="lesson-2-4.html" data-lesson="2-4"><bdi>2.4</bdi><span><span class="lb" dir="ltr"><bdi>git commit</bdi>:</span> تسجيل نسخة</span></a>
+    <a class="rli" href="lesson-2-5.html" data-lesson="2-5"><bdi>2.5</bdi><span><bdi>git log</bdi> و <span class="lb" dir="ltr"><bdi>git diff</bdi>:</span> تقرا التاريخ والفرق</span></a>
+    <a class="rli" href="lesson-2-6.html" data-lesson="2-6"><bdi>2.6</bdi><span><span class="lb" dir="ltr"><bdi>.gitignore</bdi>:</span> الملفات اللي مش هتتسجل</span></a>
+    <a class="rli cur" href="lesson-2-7.html" data-lesson="2-7"><bdi>2.7</bdi><span>التراجع: <bdi>undo</bdi> بكل أنواعه</span></a>
+    <a class="rli" href="lesson-2-8.html" data-lesson="2-8"><bdi>2.8</bdi><span><bdi>Lab</bdi> 2 · دورة العمل المحلية</span></a>
+  </nav>
+</aside>
+<div class="main">
+  <div class="lhead">
+    <div class="lcrumb"><a href="index.html">الرئيسية</a> <span>/</span> <a href="unit-2.html">الوحدة 2</a></div>
+    <h1><bdi>2.7</bdi> التراجع: <bdi>undo</bdi> بكل أنواعه</h1>
+    <div class="lmeta">
+      <span>درس <bdi>7</bdi> من <bdi>8</bdi></span>
+      <span class="dot"></span>
+      <span>حوالي <bdi>3</bdi> دقيقة قراية</span>
+    </div>
+  </div>
+  <article class="body">
+<p>التراجع في <code class="ic" dir="ltr">Git</code> مش أمر واحد، هو ست حالات مختلفة، وكل واحدة ليها الأمر الصح. اختيار الأمر الغلط هو اللي بيخلي الناس تخاف من <span class="lb" dir="ltr"><code class="ic" dir="ltr">Git</code>.</span></p>
+<h3 class="h3">الحالة الأولى: عدّلت ملف وعايز ترجّعه</h3>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git restore notes.txt</pre></figure>
+<p>بيرجّع الملف لنسخته في آخر <code class="ic" dir="ltr">commit</code>، والتعديل اللي في الـ <bdi>working directory</bdi> بيروح. مفيش رجعة بعد كده، لأن التعديل ده مكان مسجلش.</p>
+<h3 class="h3">الحالة التانية: جهّزت ملف وعايز تشيله من التجهيز</h3>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git restore --staged notes.txt</pre></figure>
+<p>بيرجّع الملف من الـ <bdi>staging</bdi> للـ <bdi>working directory</bdi>، والتعديل بيفضل موجود. ده مش بيرجّع التعديل نفسه، هو بس بيفك التجهيز.</p>
+<h3 class="h3">الحالة التالتة: آخر <bdi>commit</bdi> رسالته غلط أو ناقص</h3>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git add forgotten.txt
+$ git commit --amend --no-edit</pre></figure>
+<p>بيضيف الملف الناقص للـ <bdi>commit</bdi> الأخير، أو بيغيّر الرسالة <span class="nb">بـ <code class="ic" dir="ltr">-m "..."</code></span>. مسموح طالما الـ <bdi>commit</bdi> لسه مرفوعش. لو مرفوع، التعديل ده محتاج <code class="ic" dir="ltr">push --force</code>، وده بيأثر على أي حد شغال على نفس الفرع.</p>
+<h3 class="h3">الحالة الرابعة: عايز تلغي آخر <bdi>commit</bdi> وتسيب الشغل</h3>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git reset --soft HEAD~1</pre></figure>
+<p>بيلغي آخر <code class="ic" dir="ltr">commit</code> وبيسيب تعديلاته متجهزة. النتيجة: الشغل موجود، الـ <bdi>commit</bdi> مش موجود. مفيد لو سجلت بدري وعايز تجمّع شغل أكتر في نفس الـ <span class="lb" dir="ltr"><bdi>commit</bdi>.</span></p>
+<h3 class="h3">الحالة الخامسة: عايز تلغي آخر <bdi>commit</bdi> وتفك التجهيز كمان</h3>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git reset HEAD~1</pre></figure>
+<p>ده الافتراضي (<span class="lb" dir="ltr"><code class="ic" dir="ltr">--mixed</code>)</span>: بيلغي الـ <bdi>commit</bdi>، التعديلات تفضل في الملفات بس مش متجهزة.</p>
+<aside class="cal cal-warn"><code class="ic" dir="ltr">git reset --hard HEAD~1</code> بيمسح الـ <bdi>commit</bdi> وتعديلاته من الملفات نهائيًا. مفيش تأكيد، مفيش سلة محذوفات. متستخدموش غير وإنت متأكد 100%، وخد نسخة من الملفات لو مش متأكد.</aside>
+<h3 class="h3">الحالة السادسة: <bdi>commit</bdi> قديم غلط ومرفوع بالفعل</h3>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git revert 8c1d2f4</pre></figure>
+<p>بيعمل <code class="ic" dir="ltr">commit</code> جديد بيلغي تأثير الـ <bdi>commit</bdi> القديم، من غير ما يمسح التاريخ. ده الصح في المشاريع المشتركة، لأن مسح <bdi>commit</bdi> من التاريخ بيبوّظ نسخ كل اللي شغالين معاك.</p>
+<h3 class="h3">جدول الاختيار السريع</h3>
+<div class="tw"><table class="tb"><thead><tr><th>عايز تعمل إيه</th><th>الأمر</th></tr></thead><tbody><tr><td>ترجّع تعديل مش متسجل</td><td class="cmd" data-l="الأمر"><bdi>git restore FILE</bdi><button class="copy mini" type="button" data-copy data-text="git restore FILE" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr><tr><td>تشيل ملف من التجهيز</td><td class="cmd" data-l="الأمر"><bdi>git restore --staged FILE</bdi><button class="copy mini" type="button" data-copy data-text="git restore --staged FILE" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr><tr><td>تصلّح آخر <bdi>commit</bdi></td><td class="cmd" data-l="الأمر"><bdi>git commit --amend</bdi><button class="copy mini" type="button" data-copy data-text="git commit --amend" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr><tr><td>تلغي آخر <bdi>commit</bdi> وتسيب الشغل متجهّز</td><td class="cmd" data-l="الأمر"><bdi>git reset --soft HEAD~1</bdi><button class="copy mini" type="button" data-copy data-text="git reset --soft HEAD~1" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr><tr><td>تلغي آخر <bdi>commit</bdi> وتفك التجهيز</td><td class="cmd" data-l="الأمر"><bdi>git reset HEAD~1</bdi><button class="copy mini" type="button" data-copy data-text="git reset HEAD~1" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr><tr><td>تمسح آخر <bdi>commit</bdi> نهائيًا</td><td class="cmd" data-l="الأمر"><bdi>git reset --hard HEAD~1</bdi><button class="copy mini" type="button" data-copy data-text="git reset --hard HEAD~1" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr><tr><td>تلغي <bdi>commit</bdi> قديم من غير مسح التاريخ</td><td class="cmd" data-l="الأمر"><bdi>git revert HASH</bdi><button class="copy mini" type="button" data-copy data-text="git revert HASH" data-label="نسخ" aria-label="نسخ الأمر">نسخ</button></td></tr></tbody></table></div>
+<h3 class="h3">لو عملت <code class="ic" dir="ltr">reset --hard</code> بالغلط</h3>
+<p><code class="ic" dir="ltr">git reflog</code> بيسجل كل حركة عملها <code class="ic" dir="ltr">HEAD</code>، حتى اللي اتمسحت:</p>
+<figure class="code"><div class="code-h"><span class="code-l">Terminal</span><button class="copy" type="button" data-copy aria-label="نسخ الأمر">نسخ</button></div><pre class="code-b">$ git reflog
+$ git reset --hard HEAD@{2}</pre></figure>
+<p>هتلاقي رقم الـ <bdi>commit</bdi> اللي كان قبل الحركة، وتقدر ترجع له. <code class="ic" dir="ltr">reflog</code> شبكة أمان محلية، وبيتفضل موجود حوالي 30 يوم افتراضيًا. التفاصيل في الوحدة السابعة.</p>
+  </article>
+  <div class="lend">
+    <button class="fin" id="finishBtn" type="button" data-lesson="2-7">خلصت الدرس ده</button>
+    <div class="lend-t" id="lendT">علم عليه وهتلاقي نفسك في الشريط اللي فوق.</div>
+  </div>
+  <nav class="lnav">
+    <a class="navbtn" href="lesson-2-6.html"><small>الدرس اللي فات</small><b><span class="lb" dir="ltr"><bdi>.gitignore</bdi>:</span> الملفات اللي مش هتتسجل</b></a>
+    <a class="navbtn nx" href="lesson-2-8.html"><small>الدرس الجاي</small><b><bdi>Lab</bdi> 2 · دورة العمل المحلية</b></a>
+  </nav>
+</div>
+</main><footer class="ftr">
+  <div class="social">
+    <a class="soc" href="https://www.facebook.com/share/19tprR5JzH/" aria-label="Facebook" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.3 0-1.3-.1-2.45-.1-2.4 0-4.05 1.45-4.05 4.15v2.25H7.5V14h2.7v8h3.3z"/></svg>
+    </a>
+    <a class="soc" href="https://www.instagram.com/mshmsh_tech" aria-label="Instagram" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5 0-4.7.07-.94.04-1.4.2-1.72.32-.42.16-.72.36-1.03.67-.31.31-.5.61-.67 1.03-.13.33-.28.78-.32 1.72C3.5 8.5 3.5 8.85 3.5 12s0 3.5.07 4.7c.04.94.2 1.4.32 1.72.16.42.36.72.67 1.03.31.31.61.5 1.03.67.33.13.78.28 1.72.32 1.2.06 1.55.07 4.7.07s3.5 0 4.7-.07c.94-.04 1.4-.2 1.72-.32.42-.16.72-.36 1.03-.67.31-.31.5-.61.67-1.03.13-.33.28-.78.32-1.72.06-1.2.07-1.55.07-4.7s0-3.5-.07-4.7c-.04-.94-.2-1.4-.32-1.72a2.8 2.8 0 0 0-.67-1.03 2.8 2.8 0 0 0-1.03-.67c-.33-.13-.78-.28-1.72-.32C15.5 4 15.15 4 12 4zm0 3.05a4.95 4.95 0 1 1 0 9.9 4.95 4.95 0 0 1 0-9.9zm0 1.8a3.15 3.15 0 1 0 0 6.3 3.15 3.15 0 0 0 0-6.3zm6.3-1.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg>
+    </a>
+    <a class="soc" href="https://www.linkedin.com/company/mshmsh-tech/" aria-label="LinkedIn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0zM3.3 8.4h3.3V21H3.3V8.4zm5.6 0h3.16v1.72h.05c.44-.83 1.52-1.7 3.13-1.7 3.35 0 3.97 2.2 3.97 5.07V21h-3.3v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.38 1.6-2.38 3.27V21H8.9V8.4z"/></svg>
+    </a>
+  </div>
+  <div>دليل Git و GitHub بالعربي · <span class="made">MshMsh Tech</span></div>
+</footer>
+<script>window.GUIDE={"total":44,"units":[{"n":1,"ids":["1-1","1-2","1-3","1-4","1-5","1-6"]},{"n":2,"ids":["2-1","2-2","2-3","2-4","2-5","2-6","2-7","2-8"]},{"n":3,"ids":["3-1","3-2","3-3","3-4","3-5","3-6"]},{"n":4,"ids":["4-1","4-2","4-3","4-4","4-5","4-6"]},{"n":5,"ids":["5-1","5-2","5-3","5-4","5-5","5-6"]},{"n":6,"ids":["6-1","6-2","6-3","6-4","6-5","6-6","6-7","6-8"]},{"n":7,"ids":["7-1","7-2","7-3","7-4"]}]};</script>
+<script src="./js/main.js"></script>
+</body>
+</html>
